@@ -137,7 +137,7 @@ Developed a three-page interactive dashboard.
 - Gross sales and discount analysis
 - Discount effectiveness
 
-![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Productdiscount.png)
+![Dashboard][Productdiscount]
 
 ## Dashboard Features
 
