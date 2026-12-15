@@ -137,7 +137,7 @@ Developed a three-page interactive dashboard.
 - Gross sales and discount analysis
 - Discount effectiveness
 
-![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Product&discount.png)
+![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Product%20%26%20discount.png)
 
 ## Dashboard Features
 
@@ -175,5 +175,5 @@ This project demonstrates an end-to-end data analytics workflow, combining data 
 ## 👨‍💻 Author & Links
 * **Created by:** Shahnawaz Khan
 * **LinkedIn:** <a href="https://www.linkedin.com/in/shahnawaz-khan-b37bba26a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BVonvbdoeRVmOQwwPntP3wQ%3D%3D">
-* **Instagram:** [< a href ="https://www.instagram.com/mrkhan_8002/">]
-* **Store Location:** Rallaguda Road, Shamshabad, Hyderabad ([< a href="https://maps.app.goo.gl/H6seczuNF7M3DFKc6">])
+* **Instagram:** < a href ="https://www.instagram.com/mrkhan_8002/">
+* **Store Location:** Rallaguda Road, Shamshabad, Hyderabad < a href="https://maps.app.goo.gl/H6seczuNF7M3DFKc6">
