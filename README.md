@@ -36,7 +36,7 @@ The project follows a complete data analytics workflow, from data preparation to
 The project uses three main data tables:
 
 **1. Sales Data**
-📁 < a href="https:github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Sales.csv"> [Cleaned_Sales_Data]
+📁 < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Sales.csv"> [Cleaned_Sales_Data]
 
 - Transaction ID
 - Order ID
