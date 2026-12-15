@@ -2,7 +2,7 @@
 
 An end-to-end sales analytics project using **Excel, SQL, Power BI, and DAX** to transform raw retail sales data into meaningful business insights.
 
-## Project Overview
+## 📌 Project Overview
 
 This project analyzes October 2026 sales data for Little Twins, a baby products retail store. The objective is to clean and prepare raw data, perform SQL-based analysis, build an interactive Power BI dashboard, and identify insights related to sales performance, customer behavior, product performance, and discounts.
 
@@ -17,7 +17,7 @@ The project follows a complete data analytics workflow, from data preparation to
 - Analyze discount patterns and their impact.
 - Build an interactive dashboard to support business decisions.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -28,7 +28,7 @@ The project follows a complete data analytics workflow, from data preparation to
 | DAX | Measures, KPIs, and calculations |
 | Data Modeling | Relationships between data tables |
 
-## Dataset Overview
+## 📁 Dataset Overview
 
 The project uses three main data tables:
 
