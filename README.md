@@ -9,7 +9,7 @@ This project analyzes October 2026 sales data for Little Twins, a baby products 
 The project follows a complete data analytics workflow, from data preparation to interactive business reporting.
 
 ## 📊 Interactive Dashboard Preview
-
+(https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Sales_Overview.png)
 
 ## 📁 Business Objectives
 
