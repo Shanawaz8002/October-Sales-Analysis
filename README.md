@@ -36,6 +36,8 @@ The project follows a complete data analytics workflow, from data preparation to
 The project uses three main data tables:
 
 **1. Sales Data**
+📁 < a href="https:github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Sales.csv"> [Cleaned_Sales_Data]
+
 - Transaction ID
 - Order ID
 - Transaction Date
@@ -51,16 +53,21 @@ The project uses three main data tables:
 - Salesperson
 
 **2. Customers Data**
+📁 < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Customers.csv"> [Cleaned_Customers_Data]
+
 - Customer ID
 - Customer information
 - Registration details
 
 **3. Products Data**
+📁 < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Products.csv"> [Cleaned_Products_Data]
+
 - Product ID
 - Product information
 - Product category
 
 ## 📌 Project Workflow
+📁 <a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Dataset.xlsx"> [Overall_Cleaned_Data]
 
 ### 1. 🧹 Data Cleaning & Preparation – Excel / Power Query
 
@@ -71,6 +78,7 @@ The project uses three main data tables:
 - Prepared clean sales, customer, and product tables.
 
 ### 2. 📄 SQL Analysis
+📁 < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/%F0%9F%93%8A%20LittleTwins_October_SQL_Queries.docx"> [Sql-Analysis]
 
 Performed business-oriented SQL analysis using:
 - Aggregate functions
@@ -82,6 +90,7 @@ Performed business-oriented SQL analysis using:
 - Date-based analysis
 
 ### 3. Data Modeling
+📁 < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Oct_Dashboard.pbix"> [PowerBI_Workflow]
 
 - Created relationships between Sales, Customers, and Products tables.
 - Organized the data model for analytical reporting.
@@ -110,6 +119,8 @@ Developed a three-page interactive dashboard.
 - Payment mode analysis
 - Location-based analysis
 
+![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Sales_Overview.png)
+
 **Page 2 – Customer Insights**
 - New vs Returning Customers
 - Top customers
@@ -117,12 +128,16 @@ Developed a three-page interactive dashboard.
 - Customer age distribution
 - Customer contribution and behavior
 
+![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Customers_Insights.png)
+
 **Page 3 – Product & Discounts**
 - Product performance
 - Top and low-performing products
 - Category-wise analysis
 - Gross sales and discount analysis
 - Discount effectiveness
+
+![Dashboard](https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Product & discount.png)
 
 ## Dashboard Features
 
@@ -144,9 +159,9 @@ Developed a three-page interactive dashboard.
 
 ## 📃  Project Files
 
-- `Oct_Dashboard.pbix` – Power BI dashboard file.
-- Cleaned datasets – Prepared sales, customer, and product data.
-- SQL scripts – Queries used for business analysis.
+- < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/Oct_Dashboard.pbix"> – Power BI dashboard file.
+- < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/LT_Cleaned_Oct_Dataset.xlsx"> - Cleaned datasets – Prepared sales, customer, and product data.
+- < a href="https://github.com/Shanawaz8002/October-Sales-Analysis/blob/main/%F0%9F%93%8A%20LittleTwins_October_SQL_Queries.docx"> -SQL scripts
 
 ## Conclusion
 
@@ -159,6 +174,6 @@ This project demonstrates an end-to-end data analytics workflow, combining data 
     
 ## 👨‍💻 Author & Links
 * **Created by:** Shahnawaz Khan
-* **LinkedIn:** [Add your LinkedIn URL]
-* **Instagram:** [Add your Instagram URL]
-* **Store Location:** Rallaguda Road, Shamshabad, Hyderabad ([Google Maps Link])
+* **LinkedIn:** <a href="https://www.linkedin.com/in/shahnawaz-khan-b37bba26a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BVonvbdoeRVmOQwwPntP3wQ%3D%3D">
+* **Instagram:** [< a href ="https://www.instagram.com/mrkhan_8002/">]
+* **Store Location:** Rallaguda Road, Shamshabad, Hyderabad ([< a href="https://maps.app.goo.gl/H6seczuNF7M3DFKc6">])
