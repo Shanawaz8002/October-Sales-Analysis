@@ -1,0 +1,38 @@
+Product_ID,Product_Name,Category,List_Unit_Price
+P001,Pampers Premium Care,Diapers,899
+P002,Huggies Dry,Diapers,749
+P003,MamyPoko Pants,Diapers,699
+P004,Huggies Wonder Pants,Diapers,799
+P005,Baby Romper,Baby Clothing,399
+P006,Baby Frock,Baby Clothing,549
+P007,Baby T-Shirt,Baby Clothing,249
+P008,Baby Night Suit,Baby Clothing,499
+P009,Baby Pants,Baby Clothing,299
+P010,Baby Lotion,Baby Care,220
+P011,Baby Shampoo,Baby Care,185
+P012,Baby Oil,Baby Care,160
+P013,Baby Powder,Baby Care,145
+P014,Baby Wipes,Baby Care,199
+P015,Feeding Bottle,Feeding,299
+P016,Sipper,Feeding,249
+P017,Baby Spoon,Feeding,99
+P018,Bowl Set,Feeding,279
+P019,Soft Toy,Toys,349
+P020,Toy Car,Toys,199
+P021,Building Blocks,Toys,499
+P022,Rattle,Toys,129
+P023,Musical Toy,Toys,599
+P024,Doll,Toys,449
+P025,Baby Sandals,Footwear,299
+P026,Baby Shoes,Footwear,499
+P027,Kids Sneakers,Footwear,699
+P028,Kids Slippers,Footwear,199
+P029,Baby Cap,Accessories,99
+P030,Baby Socks,Accessories,89
+P031,Bib,Accessories,79
+P032,Hair Clips,Accessories,59
+P033,School Bag,Bags,699
+P034,Baby Bag,Bags,899
+P035,Lunch Bag,Bags,299
+P036,Baby Mosquito Net,Baby Care,399
+P037,Baby Walker,Toys,2499
