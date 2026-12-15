@@ -1,14 +1,17 @@
-# Little Twins | October 2026 Sales Analytics Project
+# 👶 Little Twins | October 2026 Sales Analytics Project
 
 An end-to-end sales analytics project using **Excel, SQL, Power BI, and DAX** to transform raw retail sales data into meaningful business insights.
 
-## 📌 Project Overview
+## 🎯 Project Overview
 
 This project analyzes October 2026 sales data for Little Twins, a baby products retail store. The objective is to clean and prepare raw data, perform SQL-based analysis, build an interactive Power BI dashboard, and identify insights related to sales performance, customer behavior, product performance, and discounts.
 
 The project follows a complete data analytics workflow, from data preparation to interactive business reporting.
 
-## Business Objectives
+## 📊 Interactive Dashboard Preview
+
+
+## 📁 Business Objectives
 
 - Analyze overall sales performance.
 - Understand customer purchasing behavior.
@@ -57,9 +60,9 @@ The project uses three main data tables:
 - Product information
 - Product category
 
-## Project Workflow
+## 📌 Project Workflow
 
-### 1. Data Cleaning & Preparation – Excel / Power Query
+### 1. 🧹 Data Cleaning & Preparation – Excel / Power Query
 
 - Inspected the raw dataset.
 - Handled missing and invalid values.
@@ -67,7 +70,7 @@ The project uses three main data tables:
 - Checked duplicate and inconsistent records.
 - Prepared clean sales, customer, and product tables.
 
-### 2. SQL Analysis
+### 2. 📄 SQL Analysis
 
 Performed business-oriented SQL analysis using:
 - Aggregate functions
@@ -95,7 +98,7 @@ Examples of analytical areas:
 - Product performance
 - Discount analysis
 
-### 5. Power BI Dashboard Development
+### 5.🔑 Power BI Dashboard Development
 
 Developed a three-page interactive dashboard.
 
@@ -130,7 +133,7 @@ Developed a three-page interactive dashboard.
 - Multi-page dashboard navigation
 - KPI validation against source data
 
-## Key Learning Outcomes
+## ⏳ Key Learning Outcomes
 
 - Practical experience in data cleaning and transformation.
 - Writing SQL queries for business analysis.
@@ -139,7 +142,7 @@ Developed a three-page interactive dashboard.
 - Designing interactive Power BI dashboards.
 - Translating raw business data into actionable insights.
 
-## Project Files
+## 📃  Project Files
 
 - `Oct_Dashboard.pbix` – Power BI dashboard file.
 - Cleaned datasets – Prepared sales, customer, and product data.
@@ -154,7 +157,7 @@ This project demonstrates an end-to-end data analytics workflow, combining data 
 **Tools:** Excel | Power Query | SQL | Power BI | DAX
 
     
-## 👤 Author & Links
+## 👨‍💻 Author & Links
 * **Created by:** Shahnawaz Khan
 * **LinkedIn:** [Add your LinkedIn URL]
 * **Instagram:** [Add your Instagram URL]
